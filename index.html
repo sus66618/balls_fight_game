@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Balls Fight</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="arena"></canvas>
+
+  <!-- Matter.js -->
+  <script src="https://unpkg.com/matter-js@0.19.0/build/matter.min.js"></script>
+
+  <!-- App scripts — order matters (dependency chain) -->
+  <script src="js/config.js"></script>
+  <script src="js/skills/skill.js"></script>
+  <script src="js/skills/frontalAOE.js"></script>
+  <script src="js/entities/ball.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
